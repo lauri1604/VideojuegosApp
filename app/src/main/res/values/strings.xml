@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">VideojuegosApp</string>
+    <string name="control_de_videojuegos">CONTROL DE VIDEOJUEGOS</string>
+    <string name="partidas_completadas">Partidas completadas</string>
+    <string name="completar_partida">Completar partida</string>
+    <string name="reiniciar">Reiniciar</string>
+    <string name="estadisticas">Ver estadísticas</string>
+    <string name="ppartidas_completadas">Ppartidas completadas: </string>
+    <string name="resumen">RESUMEN</string>
+    <string name="principiante">Principiante</string>
+    <string name="nivel">Nivel: </string>
+    <string name="intermedio">Intermedio</string>
+    <string name="experto">Experto</string>
+</resources>
